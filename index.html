@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DGP Papéis e Comunicação Visual – Muito mais que papel</title>
+<meta name="description" content="Há mais de 26 anos a DGP Papéis distribui papéis, produtos químicos, bobinas, filamentos, comunicação visual, insumos gráficos e envelopes para todo o Brasil. Goiânia - GO.">
+<meta name="theme-color" content="#16124a">
+<meta property="og:title" content="DGP Papéis e Comunicação Visual – Muito mais que papel">
+<meta property="og:description" content="Soluções completas para impressão, comunicação visual, indústria e muito mais.">
+<meta property="og:image" content="assets/foto-sede.jpg">
+<link rel="preload" as="image" href="assets/video-poster.jpg">
+<meta property="og:locale" content="pt_BR">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy-900:#0f0c33;
+  --navy-800:#16124a;
+  --navy-700:#1f1a66;
+  --brand:#4b3ee0;
+  --brand-2:#5b5cf0;
+  --brand-soft:#eceafd;
+  --ink:#1b1a2e;
+  --muted:#5d5c73;
+  --line:#e4e3ee;
+  --bg:#f6f6fb;
+  --white:#fff;
+  --green:#1fa855;
+  --radius:14px;
+  --shadow:0 10px 30px -12px rgba(22,18,74,.25);
+  --max:1240px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:Montserrat,system-ui,sans-serif;color:var(--ink);background:var(--white);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.container{width:min(var(--max),100% - 48px);margin-inline:auto}
+.icon{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* Botões */
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:10px;font-weight:700;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;transition:transform .15s,box-shadow .15s,background .15s,color .15s;white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:linear-gradient(90deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 10px 24px -10px rgba(75,62,224,.7)}
+.btn-dark{background:var(--navy-800);color:#fff}
+.btn-dark:hover{background:var(--brand)}
+.btn-outline-light{border:1.5px solid rgba(255,255,255,.25);color:#fff}
+.btn-outline-light:hover{border-color:#fff;background:rgba(255,255,255,.06)}
+.btn-outline{border:1.5px solid var(--brand);color:var(--brand)}
+.btn-outline:hover{background:var(--brand);color:#fff}
+.btn-green{background:var(--green);color:#fff}
+.btn-white{background:#fff;color:var(--brand)}
+.wa-dot{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--green);color:#fff}
+.wa-dot .icon{width:14px;height:14px}
+
+/* Header */
+.header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .2s,box-shadow .2s}
+.header.scrolled{border-color:var(--line);box-shadow:0 6px 20px -14px rgba(0,0,0,.3)}
+.header .container{display:flex;align-items:center;gap:32px;height:72px}
+.logo img{height:56px;width:auto}
+.nav{display:flex;gap:28px;margin-left:auto;margin-right:auto}
+.nav a{font-size:.75rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ink);position:relative;padding:6px 0}
+.nav a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--brand);transition:width .2s}
+.nav a:hover::after,.nav a.active::after{width:100%}
+.header-contact{display:flex;flex-direction:column;font-size:.78rem;line-height:1.35}
+.header-contact a:first-child{display:flex;align-items:center;gap:6px;font-weight:600}
+.header-contact a:first-child .icon{width:14px;height:14px;color:var(--brand)}
+.header-contact a:last-child{color:var(--muted)}
+.header .btn{padding:12px 18px}
+.menu-toggle{display:none;margin-left:auto;padding:8px}
+.menu-toggle .icon{width:26px;height:26px}
+
+/* Hero */
+.hero{background:linear-gradient(135deg,var(--navy-900),var(--navy-700));color:#fff;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:auto -10% -40% auto;width:700px;height:700px;background:radial-gradient(circle,rgba(91,92,240,.35),transparent 65%);pointer-events:none}
+.hero .container{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;padding:56px 0 64px;position:relative}
+.hero h1{font-size:clamp(2.6rem,5.4vw,4.2rem);font-weight:900;line-height:1;letter-spacing:-.02em}
+.hero h1 span{color:#7d7cff}
+.hero p.lead{margin:24px 0 32px;max-width:440px;color:rgba(255,255,255,.75);font-size:1rem}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid rgba(255,255,255,.18);border-radius:var(--radius);background:rgba(255,255,255,.04);max-width:520px}
+.stat{padding:16px 14px;border-right:1px solid rgba(255,255,255,.12)}
+.stat:last-child{border-right:0}
+.stat .icon{width:16px;height:16px;color:#9d9cff;margin-bottom:6px}
+.stat strong{display:block;font-size:1rem;font-weight:800}
+.stat small{font-size:.66rem;color:rgba(255,255,255,.6);line-height:1.3;display:block}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+.hero-media{border-radius:18px;overflow:hidden;box-shadow:0 30px 60px -20px rgba(0,0,0,.6);aspect-ratio:6/5}
+.hero-media video{width:100%;height:100%;object-fit:cover;display:block}
+
+/* Seções */
+section{padding:88px 0}
+.section-title{text-align:center;font-size:clamp(1.3rem,2.3vw,1.7rem);font-weight:800;text-transform:uppercase;letter-spacing:.02em;margin-bottom:48px}
+.section-title::after{content:"";display:block;width:52px;height:3px;background:var(--brand);border-radius:3px;margin:14px auto 0}
+.dark{background:linear-gradient(135deg,var(--navy-900),var(--navy-700));color:#fff}
+.soft{background:var(--bg)}
+.eyebrow{font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+
+/* Sobre */
+.about .container{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.about .big{font-size:clamp(2.4rem,4.4vw,3.4rem);font-weight:900;color:var(--brand);line-height:1.05}
+.about h2{font-size:clamp(1.2rem,2vw,1.5rem);font-weight:800;text-transform:uppercase;margin-bottom:22px}
+.about p{color:var(--muted);font-size:.95rem;margin-bottom:14px}
+.about .btn{margin-top:14px}
+.about-media{position:relative;padding-bottom:56px}
+.about-media img{border-radius:18px;box-shadow:var(--shadow);width:100%;aspect-ratio:4/3;object-fit:cover}
+.about-media .stats{position:absolute;left:6%;right:3%;bottom:0;max-width:none;background:var(--navy-800);border:0;box-shadow:var(--shadow);color:#fff}
+.about-media .stat strong{font-size:1.25rem}
+
+/* Diferenciais */
+.features{display:grid;grid-template-columns:repeat(8,1fr)}
+.feature{text-align:center;padding:8px 14px;border-right:1px solid rgba(255,255,255,.14)}
+.feature:last-child{border-right:0}
+.feature .icon{width:30px;height:30px;color:#9d9cff;margin:0 auto 14px;stroke-width:1.5}
+.feature strong{display:block;font-size:.82rem;font-weight:700}
+.feature span{font-size:.75rem;color:rgba(255,255,255,.6);line-height:1.35;display:block}
+
+/* Carrossel */
+.carousel{position:relative}
+.track{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;scroll-behavior:smooth;padding-bottom:4px}
+.track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 calc((100% - 36px)/3);scroll-snap-align:start;border-radius:12px;overflow:hidden;aspect-ratio:4/3;position:relative;background:#ddd}
+.slide img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.slide:hover img{transform:scale(1.05)}
+.slide figcaption{position:absolute;inset:auto 0 0 0;padding:28px 16px 14px;font-size:.8rem;font-weight:600;color:#fff;background:linear-gradient(transparent,rgba(15,12,51,.85));opacity:0;transition:opacity .25s}
+.slide:hover figcaption{opacity:1}
+.arrow{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;background:var(--navy-800);color:#fff;display:grid;place-items:center;box-shadow:var(--shadow);z-index:2;transition:background .15s}
+.arrow:hover{background:var(--brand)}
+.arrow.prev{left:-22px}.arrow.next{right:-22px}
+.dots{display:flex;justify-content:center;gap:8px;margin-top:22px}
+.dots button{width:8px;height:8px;border-radius:8px;background:#cfcde0;transition:width .2s,background .2s}
+.dots button.on{width:26px;background:var(--brand)}
+
+/* Missão, visão e valores */
+.mvv{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card-dark{border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.03);border-radius:var(--radius);padding:30px 26px}
+.card-dark .icon{width:30px;height:30px;color:#8b8aff;margin-bottom:18px;stroke-width:1.6}
+.card-dark h3{font-size:1.15rem;font-weight:800;margin-bottom:12px}
+.card-dark p{font-size:.85rem;color:rgba(255,255,255,.7)}
+.values{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:8px 18px;font-size:.84rem;color:rgba(255,255,255,.75)}
+.values li{padding-left:14px;position:relative}
+.values li::before{content:"";position:absolute;left:0;top:.6em;width:5px;height:5px;border-radius:50%;background:#8b8aff}
+.cta{margin-top:40px;border-radius:18px;background:linear-gradient(90deg,#4a2fd1,var(--brand-2));padding:36px 40px;display:flex;align-items:center;gap:28px}
+.cta>.icon{width:46px;height:46px;stroke-width:1.4}
+.cta h3{font-size:clamp(1.2rem,2vw,1.6rem);font-weight:900;text-transform:uppercase;line-height:1.15}
+.cta p{font-size:.85rem;opacity:.85;margin-top:6px}
+.cta .actions{margin-left:auto;display:flex;gap:12px;flex-wrap:wrap}
+
+/* Produtos */
+.products-sec{padding:96px 0 104px}
+.products-head{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-bottom:44px;flex-wrap:wrap}
+.products-head .eyebrow{color:var(--brand)}
+.products-head h2{font-size:clamp(2rem,3.8vw,2.9rem);font-weight:900;text-transform:uppercase;line-height:1.05;margin:6px 0 12px}
+.products-head p:last-child{color:var(--muted);max-width:560px}
+.products{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.product{background:#fff;border:1px solid var(--line);border-radius:18px;padding:30px 26px 26px;min-height:240px;display:flex;flex-direction:column;gap:10px;position:relative;overflow:hidden;isolation:isolate;transition:transform .25s,box-shadow .25s,border-color .25s,color .25s}
+.product::before{content:"";position:absolute;inset:0;background:linear-gradient(135deg,var(--navy-800),var(--brand));opacity:0;transition:opacity .3s;z-index:-1}
+.product:hover{transform:translateY(-6px);box-shadow:0 24px 40px -18px rgba(75,62,224,.55);border-color:transparent;color:#fff}
+.product:hover::before{opacity:1}
+.product .badge{width:58px;height:58px;border-radius:16px;display:grid;place-items:center;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;margin-bottom:10px;box-shadow:0 10px 20px -10px rgba(75,62,224,.8);transition:background .25s}
+.product:hover .badge{background:rgba(255,255,255,.15);box-shadow:none}
+.product .badge .icon{width:28px;height:28px;margin:0;color:#fff;stroke-width:1.6}
+.product h3{font-size:1.12rem;font-weight:800;line-height:1.25}
+.product p{font-size:.86rem;color:var(--muted);line-height:1.55;transition:color .25s}
+.product:hover p{color:rgba(255,255,255,.8)}
+.product .more{display:flex;align-items:center;gap:6px;font-size:.78rem;font-weight:700;color:var(--brand);margin-top:auto;padding-top:8px;transition:color .25s,gap .2s}
+.product:hover .more{color:#fff;gap:10px}
+.product .more .icon{width:15px;height:15px;margin:0}
+
+/* Orçamento */
+.quote .container{display:grid;grid-template-columns:1fr 1.15fr;gap:56px;align-items:start}
+.quote h2{font-size:clamp(1.5rem,2.6vw,2rem);font-weight:900;text-transform:uppercase;line-height:1.15;margin:8px 0 16px}
+.quote h2 span{color:var(--brand)}
+.quote .intro p{color:var(--muted);margin-bottom:26px}
+.contact-list{list-style:none;display:grid;gap:16px}
+.contact-list li{display:flex;gap:14px;align-items:flex-start;font-size:.9rem}
+.contact-list .bubble{width:42px;height:42px;border-radius:12px;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;flex-shrink:0}
+.contact-list small{display:block;color:var(--muted);font-size:.75rem;font-weight:600;text-transform:uppercase;letter-spacing:.06em}
+.form{background:#fff;border:1px solid var(--line);border-radius:18px;padding:32px;box-shadow:var(--shadow);display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.field{display:flex;flex-direction:column;gap:6px}
+.field.full{grid-column:1/-1}
+.field label{font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em}
+.field input,.field select,.field textarea{font:inherit;font-size:.9rem;border:1.5px solid var(--line);border-radius:10px;padding:12px 14px;background:var(--bg);color:var(--ink);transition:border-color .15s,background .15s}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--brand);background:#fff}
+.field textarea{min-height:110px;resize:vertical}
+.form .submit{grid-column:1/-1;display:flex;gap:12px;flex-wrap:wrap}
+.form .submit .btn{flex:1;justify-content:center}
+.form-note{grid-column:1/-1;font-size:.75rem;color:var(--muted)}
+
+/* Footer */
+.footer{background:var(--navy-900);color:rgba(255,255,255,.7);font-size:.84rem}
+.footer .cols{display:grid;grid-template-columns:1.3fr 1fr 1fr 1.2fr 1fr;gap:36px;padding:64px 0 48px}
+.footer img{height:72px;width:auto;margin-bottom:18px}
+.footer h4{color:#fff;font-size:.75rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;margin-bottom:16px}
+.footer ul{list-style:none;display:grid;gap:8px}
+.footer a:hover{color:#fff}
+.footer .contact li{display:flex;gap:10px}
+.footer .contact .icon{width:16px;height:16px;color:#8b8aff;margin-top:3px}
+.socials{display:flex;gap:10px;margin-top:20px}
+.socials a{width:36px;height:36px;border-radius:8px;background:rgba(255,255,255,.08);display:grid;place-items:center;transition:background .15s}
+.socials a:hover{background:var(--brand)}
+.socials .icon{width:17px;height:17px}
+.footer .bottom{border-top:1px solid rgba(255,255,255,.1);padding:20px 0;display:flex;justify-content:space-between;gap:12px;font-size:.75rem;flex-wrap:wrap}
+
+/* WhatsApp flutuante */
+.wa-float{position:fixed;right:22px;bottom:22px;z-index:60;width:58px;height:58px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;box-shadow:0 12px 28px -8px rgba(31,168,85,.7);transition:transform .2s}
+.wa-float:hover{transform:scale(1.08)}
+.wa-float svg{width:30px;height:30px;fill:#fff}
+.wa-float::before{content:"";position:absolute;inset:0;border-radius:50%;background:var(--green);animation:pulse 2.2s infinite;z-index:-1}
+@keyframes pulse{0%{transform:scale(1);opacity:.6}100%{transform:scale(1.6);opacity:0}}
+
+/* Animação de entrada */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}.wa-float::before{animation:none}html{scroll-behavior:auto}}
+
+/* Responsivo */
+@media (max-width:1100px){
+  .header-contact{display:none}
+  .features{grid-template-columns:repeat(4,1fr);row-gap:32px}
+  .feature:nth-child(4n){border-right:0}
+  .footer .cols{grid-template-columns:repeat(3,1fr)}
+}
+@media (max-width:900px){
+  .menu-toggle{display:block}
+  .header .btn{display:none}
+  .nav{position:fixed;inset:72px 0 auto 0;background:#fff;flex-direction:column;gap:0;padding:8px 24px 20px;border-bottom:1px solid var(--line);box-shadow:var(--shadow);transform:translateY(calc(-100% - 80px));visibility:hidden;transition:transform .25s,visibility .25s;z-index:-1}
+  .nav.open{transform:none;visibility:visible}
+  .nav a{padding:14px 0;border-bottom:1px solid var(--line)}
+  .nav a::after{display:none}
+  .hero .container,.about .container,.quote .container{grid-template-columns:1fr}
+  .hero .container{padding:40px 0 56px;gap:40px}
+  .about .container{gap:40px}
+  .mvv{grid-template-columns:1fr}
+  .products{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .slide{flex-basis:calc((100% - 18px)/2)}
+  .cta{flex-direction:column;align-items:flex-start;padding:30px 26px}
+  .cta .actions{margin-left:0}
+  .arrow.prev{left:-8px}.arrow.next{right:-8px}
+}
+@media (max-width:600px){
+  section{padding:64px 0}
+  .container{width:calc(100% - 36px)}
+  .stats{grid-template-columns:1fr 1fr}
+  .stat:nth-child(2){border-right:0}
+  .stat:nth-child(-n+2){border-bottom:1px solid rgba(255,255,255,.12)}
+  .about-media{padding-bottom:0}
+  .about-media .stats{position:static;margin-top:-30px;margin-inline:12px}
+  .features{grid-template-columns:repeat(2,1fr)}
+  .feature:nth-child(2n){border-right:0}
+  .products{grid-template-columns:1fr}.product{min-height:0}.products-sec{padding:64px 0}
+  .slide{flex-basis:86%}
+  .form{grid-template-columns:1fr;padding:22px}
+  .footer .cols{grid-template-columns:1fr 1fr}
+  .footer .cols>div:first-child{grid-column:1/-1}
+  .hero-actions .btn,.cta .actions .btn{width:100%;justify-content:center}
+}
+</style>
+</head>
+<body>
+
+<!-- Ícones (traço estilo Lucide) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.5 12.9 17 22l-5-3-5 3 1.5-9.1"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><path d="M21 8a2 2 0 0 0-1-1.7l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.7l7 4a2 2 0 0 0 2 0l7-4a2 2 0 0 0 1-1.7z"/><path d="M3.3 7 12 12l8.7-5M12 22V12"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2M15 18H9M19 18h2a1 1 0 0 0 1-1v-3.7a1 1 0 0 0-.2-.6l-3.5-4.3a1 1 0 0 0-.8-.4H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></symbol>
+    <symbol id="i-boxes" viewBox="0 0 24 24"><path d="M2.97 12.92A2 2 0 0 0 2 14.63v3.24a2 2 0 0 0 .97 1.71l3 1.8a2 2 0 0 0 2.06 0L12 19v-5.5l-5-3-4.03 2.42ZM7 16.5l-4.74-2.85M7 16.5l5-3M7 16.5v5.17M12 13.5V19l3.97 2.38a2 2 0 0 0 2.06 0l3-1.8a2 2 0 0 0 .97-1.71v-3.24a2 2 0 0 0-.97-1.71L17 10.5l-5 3ZM17 16.5l-5-3M17 16.5l4.74-2.85M17 16.5v5.17M7.97 4.42A2 2 0 0 0 7 6.13v4.37l5 3 5-3V6.13a2 2 0 0 0-.97-1.71l-3-1.8a2 2 0 0 0-2.06 0l-3 1.8ZM12 8 7.26 5.15M12 8l4.74-2.85M12 13.5V8"/></symbol>
+    <symbol id="i-factory" viewBox="0 0 24 24"><path d="M2 20a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8l-7 5V8l-7 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2z"/><path d="M17 18h1M12 18h1M7 18h1"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-diamond" viewBox="0 0 24 24"><path d="M2.7 10.3a2.4 2.4 0 0 0 0 3.4l7.6 7.6a2.4 2.4 0 0 0 3.4 0l7.6-7.6a2.4 2.4 0 0 0 0-3.4l-7.6-7.6a2.4 2.4 0 0 0-3.4 0z"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12.8 2.2 8.6 3.9a1 1 0 0 1 0 1.8l-8.6 3.9a2 2 0 0 1-1.6 0L2.6 7.9a1 1 0 0 1 0-1.8l8.6-3.9a2 2 0 0 1 1.6 0z"/><path d="m22 17.6-9.2 4.2a2 2 0 0 1-1.6 0L2 17.6M22 12.6l-9.2 4.2a2 2 0 0 1-1.6 0L2 12.6"/></symbol>
+    <symbol id="i-flask" viewBox="0 0 24 24"><path d="M10 2v7.5L4.5 19A2 2 0 0 0 6.2 22h11.6a2 2 0 0 0 1.7-3L14 9.5V2M8.5 2h7M7 16h10"/></symbol>
+    <symbol id="i-cylinder" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/></symbol>
+    <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-fb" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol>
+    <symbol id="i-in" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4z"/><path d="M22 2 11 13"/></symbol>
+  </defs>
+</svg>
+
+<header class="header" id="topo">
+  <div class="container">
+    <a href="#topo" class="logo"><img src="assets/logo-dgp.png" alt="DGP Papéis e Comunicação Visual" width="115" height="56"></a>
+    <nav class="nav" id="nav" aria-label="Navegação principal">
+      <a href="#sobre">Sobre a DGP</a>
+      <a href="#produtos">Soluções</a>
+      <a href="#institucional">Institucional</a>
+      <a href="#orcamento" data-assunto="Quero ser representante / falar com um representante">Representantes</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <div class="header-contact">
+      <a href="tel:+556232096600"><svg class="icon"><use href="#i-phone"/></svg>(62) 3209-6600</a>
+      <a href="mailto:admdgppapeis@terra.com.br">admdgppapeis@terra.com.br</a>
+    </div>
+    <a href="#orcamento" class="btn btn-dark"><svg class="icon"><use href="#i-file"/></svg>Solicitar orçamento</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav"><svg class="icon"><use href="#i-menu"/></svg></button>
+  </div>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="hero" style="padding:0">
+    <div class="container">
+      <div class="reveal">
+        <h1>MUITO MAIS<br>QUE <span>PAPEL.</span></h1>
+        <p class="lead">Soluções completas para impressão, comunicação visual, indústria e muito mais.</p>
+        <div class="stats">
+          <div class="stat"><svg class="icon"><use href="#i-award"/></svg><strong>+<span data-count="26">26</span></strong><small>anos de mercado</small></div>
+          <div class="stat"><svg class="icon"><use href="#i-box"/></svg><strong>+<span data-count="4000">4.000</span></strong><small>produtos em linha</small></div>
+          <div class="stat"><svg class="icon"><use href="#i-users"/></svg><strong>+<span data-count="20000">20.000</span></strong><small>clientes atendidos</small></div>
+          <div class="stat"><svg class="icon"><use href="#i-truck"/></svg><strong>Atendimento</strong><small>em todo o Brasil</small></div>
+        </div>
+        <div class="hero-actions">
+          <a href="#sobre" class="btn btn-primary">Conheça a DGP <svg class="icon"><use href="#i-arrow"/></svg></a>
+          <a href="#" class="btn btn-outline-light js-wa"><span class="wa-dot"><svg class="icon"><use href="#i-phone"/></svg></span>Falar pelo WhatsApp</a>
+        </div>
+      </div>
+      <div class="hero-media reveal">
+        <video autoplay muted loop playsinline preload="metadata" poster="assets/video-poster.jpg" aria-label="Vídeo institucional da DGP Papéis: frota, estoque e atendimento">
+          <source src="assets/video-banner-dgp.mp4" type="video/mp4">
+          <source src="assets/video-banner-dgp.webm" type="video/webm">
+        </video>
+      </div>
+    </div>
+  </section>
+
+  <!-- Produtos -->
+  <section class="soft products-sec" id="produtos">
+    <div class="container">
+      <div class="products-head reveal">
+        <div>
+          <p class="eyebrow">O que a gente entrega</p>
+          <h2>Nossos produtos</h2>
+          <p>8 linhas completas e mais de 4.000 itens em estoque para gráficas, comunicação visual, indústria e escritórios.</p>
+        </div>
+        <a href="#orcamento" class="btn btn-primary">Solicitar orçamento <svg class="icon"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="products">
+        <a href="#orcamento" class="product reveal" data-produto="Papéis"><span class="badge"><svg class="icon"><use href="#i-layers"/></svg></span><h3>Papéis</h3><p>Sulfite, couché, kraft, cartões e papéis especiais.</p><span class="more">Solicitar orçamento <svg class="icon"><use href="#i-arrow"/></svg></span></a>
+        <a href="#orcamento" class="product reveal" data-produto="Produtos Químicos"><span class="badge"><svg class="icon"><use href="#i-diamond"/></svg></span><h3>Produtos Químicos</h3><p>Linha química para limpeza e uso industrial.</p><span class="more">Solicitar orçamento <svg class="icon"><use href="#i-arrow"/></svg></span></a>
+        <a href="#orcamento" class="product reveal" data-produto="Produtos Químicos Gráficos"><span class="badge"><svg class="icon"><use href="#i-flask"/></svg></span><h3>Produtos Químicos Gráficos</h3><p>Soluções químicas para pré-impressão e impressão.</p><span class="more">Solicitar orçamento <svg class="icon"><use href="#i-arrow"/></svg></span></a>
+        <a href="#orcamento" class="product reveal" data-produto="Bobinas"><span class="badge"><svg class="icon"><use href="#i-boxes"/></svg></span><h3>Bobinas</h3><p>Bobinas para impressão, plotagem e PDV.</p><span class="more">Solicitar orçamento <svg class="icon"><use href="#i-arrow"/></svg></span></a>
+        <a href="#orcamento" class="product reveal" data-produto="Filamentos"><span class="badge"><svg class="icon"><use href="#i-cylinder"/></svg></span><h3>Filamentos</h3><p>Filamentos para impressão 3D em diversas cores.</p><span class="more">Solicitar orçamento <svg class="icon"><use href="#i-arrow"/></svg></span></a>
+        <a href="#orcamento" class="product reveal" data-produto="Comunicação Visual"><span class="badge"><svg class="icon"><use href="#i-monitor"/></svg></span><h3>Comunicação Visual</h3><p>Vinis, lonas, chapados e laminados.</p><span class="more">Solicitar orçamento <svg class="icon"><use href="#i-arrow"/></svg></span></a>
+        <a href="#orcamento" class="product reveal" data-produto="Insumos Gráficos"><span class="badge"><svg class="icon"><use href="#i-file"/></svg></span><h3>Insumos Gráficos</h3><p>Tudo o que sua gráfica precisa no dia a dia.</p><span class="more">Solicitar orçamento <svg class="icon"><use href="#i-arrow"/></svg></span></a>
+        <a href="#orcamento" class="product reveal" data-produto="Envelopes"><span class="badge"><svg class="icon"><use href="#i-mail"/></svg></span><h3>Envelopes</h3><p>Envelopes em diversos formatos e gramaturas.</p><span class="more">Solicitar orçamento <svg class="icon"><use href="#i-arrow"/></svg></span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sobre -->
+  <section class="about" id="sobre">
+    <div class="container">
+      <div class="reveal">
+        <p class="eyebrow">Há mais de</p>
+        <p class="big">26 ANOS</p>
+        <h2>Construindo confiança</h2>
+        <p>A DGP Papéis nasceu em 1999 e hoje é uma das principais distribuidoras do segmento, com mais de 4.000 itens em portfólio para atender empresas de todo o Brasil.</p>
+        <p>Investimos continuamente em estrutura, tecnologia e pessoas para oferecer qualidade, agilidade e o melhor atendimento.</p>
+        <p>Frota própria na Grande Goiânia e parceria com as melhores transportadoras para entregar soluções com eficiência em todo o país.</p>
+        <a href="#institucional" class="btn btn-outline">Conheça nossa história <svg class="icon"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="about-media reveal">
+        <img src="assets/foto-sede.jpg" alt="Equipe da DGP Papéis em frente à sede da distribuidora" loading="lazy">
+        <div class="stats">
+          <div class="stat"><svg class="icon"><use href="#i-award"/></svg><strong>+26</strong><small>anos de mercado</small></div>
+          <div class="stat"><svg class="icon"><use href="#i-box"/></svg><strong>+4.000</strong><small>produtos em linha</small></div>
+          <div class="stat"><svg class="icon"><use href="#i-users"/></svg><strong>+20.000</strong><small>clientes atendidos</small></div>
+          <div class="stat"><svg class="icon"><use href="#i-truck"/></svg><strong>Brasil</strong><small>atendimento nacional</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Diferenciais -->
+  <section class="dark">
+    <div class="container">
+      <h2 class="section-title" style="margin-bottom:40px">Por que escolher a DGP?</h2>
+      <div class="features reveal">
+        <div class="feature"><svg class="icon"><use href="#i-truck"/></svg><strong>Entrega rápida</strong><span>para todo o Brasil</span></div>
+        <div class="feature"><svg class="icon"><use href="#i-boxes"/></svg><strong>Grande estoque</strong><span>e disponibilidade</span></div>
+        <div class="feature"><svg class="icon"><use href="#i-box"/></svg><strong>Mais de 4.000</strong><span>produtos</span></div>
+        <div class="feature"><svg class="icon"><use href="#i-users"/></svg><strong>Equipe</strong><span>especializada</span></div>
+        <div class="feature"><svg class="icon"><use href="#i-truck"/></svg><strong>Frota própria</strong><span>na Grande Goiânia</span></div>
+        <div class="feature"><svg class="icon"><use href="#i-factory"/></svg><strong>Importação direta</strong><span>dos principais fabricantes</span></div>
+        <div class="feature"><svg class="icon"><use href="#i-award"/></svg><strong>Parcerias com</strong><span>grandes marcas</span></div>
+        <div class="feature"><svg class="icon"><use href="#i-pin"/></svg><strong>Atendimento</strong><span>nacional</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Estrutura -->
+  <section id="estrutura">
+    <div class="container">
+      <h2 class="section-title">Nossa estrutura</h2>
+      <div class="carousel reveal">
+        <button class="arrow prev" aria-label="Foto anterior"><svg class="icon"><use href="#i-left"/></svg></button>
+        <div class="track" id="track">
+          <figure class="slide"><img src="assets/foto-atendimento.jpg" alt="Salão de atendimento da DGP Papéis" loading="lazy"><figcaption>Salão de atendimento</figcaption></figure>
+          <figure class="slide"><img src="assets/foto-almoxarifado.jpg" alt="Funcionário da DGP movendo pacotes de papel no estoque" loading="lazy"><figcaption>Almoxarifado</figcaption></figure>
+          <figure class="slide"><img src="assets/foto-bobinas.jpg" alt="Estantes com bobinas e filamentos" loading="lazy"><figcaption>Bobinas e filamentos</figcaption></figure>
+          <figure class="slide"><img src="assets/foto-frota.jpg" alt="Caminhões de entrega em frente à sede da DGP" loading="lazy"><figcaption>Frota própria</figcaption></figure>
+          <figure class="slide"><img src="assets/foto-escritorio.jpg" alt="Ambiente de escritório da distribuidora" loading="lazy"><figcaption>Escritório</figcaption></figure>
+          <figure class="slide"><img src="assets/foto-administracao.jpg" alt="Setor administrativo da DGP Papéis" loading="lazy"><figcaption>Administração</figcaption></figure>
+          <figure class="slide"><img src="assets/foto-mostruario.jpg" alt="Mostruário de chapados e laminados da DGP" loading="lazy"><figcaption>Mostruário de chapados e laminados</figcaption></figure>
+          <figure class="slide"><img src="assets/foto-filamentos.jpg" alt="Estantes com bobinas de filamentos coloridos" loading="lazy"><figcaption>Filamentos coloridos</figcaption></figure>
+          <figure class="slide"><img src="assets/foto-estoque.jpg" alt="Pacotes de papel kraft organizados no estoque" loading="lazy"><figcaption>Estoque</figcaption></figure>
+        </div>
+        <button class="arrow next" aria-label="Próxima foto"><svg class="icon"><use href="#i-right"/></svg></button>
+        <div class="dots" id="dots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Marcas + Institucional -->
+  <section class="dark" id="institucional">
+    <div class="container">
+
+      <div class="mvv">
+        <article class="card-dark reveal">
+          <svg class="icon"><use href="#i-target"/></svg>
+          <h3>MISSÃO</h3>
+          <p>Oferecer soluções completas em papéis, insumos gráficos, comunicação visual e produtos relacionados, com qualidade, agilidade e confiança, atendendo às necessidades dos clientes e construindo relações duradouras.</p>
+        </article>
+        <article class="card-dark reveal">
+          <svg class="icon"><use href="#i-eye"/></svg>
+          <h3>VISÃO</h3>
+          <p>Ser reconhecida nacionalmente como referência na distribuição e comercialização de papéis, insumos para comunicação visual e produtos do segmento, destacando-se pela qualidade, inovação, diversificação do portfólio, eficiência operacional e excelência no atendimento.</p>
+        </article>
+        <article class="card-dark reveal">
+          <svg class="icon"><use href="#i-diamond"/></svg>
+          <h3>VALORES</h3>
+          <ul class="values">
+            <li>Ética e transparência</li><li>Confiança</li>
+            <li>Compromisso com o cliente</li><li>Inovação</li>
+            <li>Qualidade</li><li>Responsabilidade</li>
+            <li>Respeito às pessoas</li><li>Excelência</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="cta reveal">
+        <svg class="icon"><use href="#i-file"/></svg>
+        <div>
+          <h3>Precisa de uma solução<br>para sua empresa?</h3>
+          <p>Nossa equipe está pronta para ajudar você a encontrar o produto ideal.</p>
+        </div>
+        <div class="actions">
+          <a href="#" class="btn btn-green js-wa"><svg class="icon"><use href="#i-phone"/></svg>Falar pelo WhatsApp</a>
+          <a href="#orcamento" class="btn btn-white">Solicitar orçamento</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Orçamento / Contato -->
+  <section class="quote" id="orcamento">
+    <div class="container" id="contato">
+      <div class="intro reveal">
+        <p class="eyebrow" style="color:var(--brand)">Fale com a gente</p>
+        <h2>Solicite seu <span>orçamento</span></h2>
+        <p>Preencha o formulário e nossa equipe comercial retorna rapidinho. Se preferir, fale direto pelos canais abaixo.</p>
+        <ul class="contact-list">
+          <li><span class="bubble"><svg class="icon"><use href="#i-phone"/></svg></span><div><small>Telefone</small><a href="tel:+556232096600">(62) 3209-6600</a></div></li>
+          <li><span class="bubble"><svg class="icon"><use href="#i-mail"/></svg></span><div><small>E-mail</small><a href="mailto:admdgppapeis@terra.com.br">admdgppapeis@terra.com.br</a></div></li>
+          <li><span class="bubble"><svg class="icon"><use href="#i-pin"/></svg></span><div><small>Endereço</small><a href="https://www.google.com/maps/search/?api=1&query=Av.+Independ%C3%AAncia%2C+5881%2C+Setor+Aeroporto%2C+Goi%C3%A2nia+-+GO" target="_blank" rel="noopener">Av. Independência, 5881 – St. Aeroporto, Goiânia - GO, CEP 74070-010</a></div></li>
+          <li><span class="bubble"><svg class="icon"><use href="#i-clock"/></svg></span><div><small>Horário</small>Segunda a sexta: 08h às 12h e 13h15 às 18h</div></li>
+        </ul>
+      </div>
+
+      <form class="form reveal" id="quoteForm" novalidate>
+        <div class="field"><label for="nome">Nome *</label><input id="nome" name="nome" required autocomplete="name" placeholder="Seu nome"></div>
+        <div class="field"><label for="empresa">Empresa</label><input id="empresa" name="empresa" autocomplete="organization" placeholder="Nome da empresa"></div>
+        <div class="field"><label for="telefone">WhatsApp / Telefone *</label><input id="telefone" name="telefone" type="tel" required autocomplete="tel" placeholder="(62) 90000-0000"></div>
+        <div class="field"><label for="email">E-mail</label><input id="email" name="email" type="email" autocomplete="email" placeholder="voce@empresa.com.br"></div>
+        <div class="field"><label for="cidade">Cidade / UF</label><input id="cidade" name="cidade" placeholder="Goiânia - GO"></div>
+        <div class="field"><label for="produto">Linha de interesse</label>
+          <select id="produto" name="produto">
+            <option value="">Selecione…</option>
+            <option>Papéis</option><option>Produtos Químicos</option><option>Produtos Químicos Gráficos</option><option>Bobinas</option><option>Filamentos</option><option>Comunicação Visual</option><option>Insumos Gráficos</option><option>Envelopes</option><option>Outros</option>
+          </select>
+        </div>
+        <div class="field full"><label for="mensagem">O que você precisa? *</label><textarea id="mensagem" name="mensagem" required placeholder="Descreva produtos, quantidades, medidas…"></textarea></div>
+        <div class="submit">
+          <button type="submit" class="btn btn-green" data-via="wa"><svg class="icon"><use href="#i-send"/></svg>Enviar pelo WhatsApp</button>
+          <button type="submit" class="btn btn-dark" data-via="mail"><svg class="icon"><use href="#i-mail"/></svg>Enviar por e-mail</button>
+        </div>
+        <p class="form-note" id="formNote">* Campos obrigatórios.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="cols">
+      <div>
+        <img src="assets/logo-dgp-light.png" alt="DGP Papéis e Comunicação Visual" loading="lazy">
+        <p>Soluções completas em papéis, produtos químicos e materiais para impressão, comunicação visual, indústria e muito mais.</p>
+        <div class="socials">
+          <a href="#" aria-label="Facebook"><svg class="icon"><use href="#i-fb"/></svg></a>
+          <a href="https://www.instagram.com/dgppapeis/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="icon"><use href="#i-ig"/></svg></a>
+          <a href="#" aria-label="LinkedIn"><svg class="icon"><use href="#i-in"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Produtos</h4>
+        <ul>
+          <li><a href="#produtos">Papéis</a></li><li><a href="#produtos">Produtos Químicos</a></li><li><a href="#produtos">Produtos Químicos Gráficos</a></li><li><a href="#produtos">Bobinas</a></li><li><a href="#produtos">Filamentos</a></li><li><a href="#produtos">Comunicação Visual</a></li><li><a href="#produtos">Insumos Gráficos</a></li><li><a href="#produtos">Envelopes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Institucional</h4>
+        <ul>
+          <li><a href="#sobre">Sobre a DGP</a></li><li><a href="#sobre">Nossa História</a></li><li><a href="#institucional">Missão, Visão e Valores</a></li><li><a href="#institucional">Política de Qualidade</a></li><li><a href="#orcamento">Representantes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Atendimento</h4>
+        <ul class="contact">
+          <li><svg class="icon"><use href="#i-phone"/></svg><a href="tel:+556232096600">(62) 3209-6600</a></li>
+          <li><svg class="icon"><use href="#i-mail"/></svg><a href="mailto:admdgppapeis@terra.com.br">admdgppapeis@terra.com.br</a></li>
+          <li><svg class="icon"><use href="#i-pin"/></svg><span>Av. Independência, 5881<br>St. Aeroporto, Goiânia - GO<br>CEP 74070-010</span></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Horário de atendimento</h4>
+        <ul><li>Segunda a sexta</li><li>08h às 12h</li><li>13h15 às 18h</li></ul>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© <span id="ano">2026</span> DGP Papéis. Todos os direitos reservados.</span>
+      <span>Desenvolvido por <strong style="color:#fff">LandingX</strong></span>
+    </div>
+  </div>
+</footer>
+
+<a href="#" class="wa-float js-wa" aria-label="Falar pelo WhatsApp">
+  <svg viewBox="0 0 32 32"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.7c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.1-1.2 2.8 1.2 3.2 1.4 3.5 2.4 3.6 5.8 5c2.1.9 3 1 4 .8.7-.1 1.9-.8 2.2-1.5s.3-1.3.2-1.5-.3-.2-.6-.4z"/></svg>
+</a>
+
+<script>
+/* ===== Configuração ===== */
+const WHATSAPP = '556232096600'; // DDI + DDD + número, só dígitos. Troque se o WhatsApp comercial for outro número.
+const EMAIL = 'admdgppapeis@terra.com.br';
+const WA_MSG = 'Olá! Vim pelo site da DGP Papéis e gostaria de mais informações.';
+
+const waLink = (msg) => `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`;
+document.querySelectorAll('.js-wa').forEach(a => { a.href = waLink(WA_MSG); a.target = '_blank'; a.rel = 'noopener'; });
+document.getElementById('ano').textContent = new Date().getFullYear();
+
+/* Header com sombra ao rolar + link ativo */
+const header = document.querySelector('.header');
+const navLinks = [...document.querySelectorAll('.nav a')];
+const sections = ['produtos','sobre','institucional','orcamento'].map(id => document.getElementById(id));
+addEventListener('scroll', () => {
+  header.classList.toggle('scrolled', scrollY > 10);
+  const y = scrollY + 120;
+  let current = '';
+  sections.forEach(s => { if (s.offsetTop <= y) current = s.id; });
+  navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + current && !a.dataset.assunto));
+}, { passive: true });
+
+/* Menu mobile */
+const nav = document.getElementById('nav'), toggle = document.getElementById('menuToggle');
+toggle.addEventListener('click', () => {
+  const open = nav.classList.toggle('open');
+  toggle.setAttribute('aria-expanded', open);
+  toggle.querySelector('use').setAttribute('href', open ? '#i-x' : '#i-menu');
+});
+navLinks.forEach(a => a.addEventListener('click', () => { nav.classList.remove('open'); toggle.setAttribute('aria-expanded', false); toggle.querySelector('use').setAttribute('href', '#i-menu'); }));
+
+/* Pré-preencher formulário a partir dos cards de produto / link Representantes */
+const form = document.getElementById('quoteForm');
+document.querySelectorAll('[data-produto]').forEach(el => el.addEventListener('click', () => { form.produto.value = el.dataset.produto; }));
+document.querySelectorAll('[data-assunto]').forEach(el => el.addEventListener('click', () => { if (!form.mensagem.value) form.mensagem.value = el.dataset.assunto + ': '; }));
+
+/* Envio do orçamento por WhatsApp ou e-mail */
+let via = 'wa';
+form.querySelectorAll('[data-via]').forEach(b => b.addEventListener('click', () => via = b.dataset.via));
+form.addEventListener('submit', e => {
+  e.preventDefault();
+  const note = document.getElementById('formNote');
+  const missing = [...form.querySelectorAll('[required]')].filter(f => !f.value.trim());
+  form.querySelectorAll('[required]').forEach(f => f.style.borderColor = f.value.trim() ? '' : '#e5484d');
+  if (missing.length) { note.textContent = 'Preencha os campos obrigatórios destacados.'; note.style.color = '#e5484d'; missing[0].focus(); return; }
+  note.textContent = '* Campos obrigatórios.'; note.style.color = '';
+  const d = Object.fromEntries(new FormData(form));
+  const opt = (rotulo, v) => v ? `${rotulo}: ${v}` : null;
+  const linhas = [
+    'Solicitação de orçamento – site DGP Papéis', '',
+    `Nome: ${d.nome}`, opt('Empresa', d.empresa), `Telefone: ${d.telefone}`,
+    opt('E-mail', d.email), opt('Cidade', d.cidade), opt('Linha de interesse', d.produto),
+    '', d.mensagem
+  ].filter(l => l !== null).join('\n');
+  if (via === 'wa') window.open(waLink(linhas), '_blank', 'noopener');
+  else location.href = `mailto:${EMAIL}?subject=${encodeURIComponent('Orçamento – ' + (d.empresa || d.nome))}&body=${encodeURIComponent(linhas)}`;
+});
+
+/* Carrossel */
+const track = document.getElementById('track');
+const slides = [...track.children];
+const dotsBox = document.getElementById('dots');
+slides.forEach((_, i) => {
+  const b = document.createElement('button');
+  b.setAttribute('aria-label', `Ir para foto ${i + 1}`);
+  b.addEventListener('click', () => track.scrollTo({ left: slides[i].offsetLeft - track.offsetLeft }));
+  dotsBox.appendChild(b);
+});
+const step = () => slides[0].offsetWidth + 18;
+document.querySelector('.arrow.prev').addEventListener('click', () => track.scrollBy({ left: -step() }));
+document.querySelector('.arrow.next').addEventListener('click', () => {
+  if (track.scrollLeft + track.clientWidth >= track.scrollWidth - 5) track.scrollTo({ left: 0 });
+  else track.scrollBy({ left: step() });
+});
+const updateDots = () => {
+  const i = Math.round(track.scrollLeft / step());
+  [...dotsBox.children].forEach((d, j) => d.classList.toggle('on', j === i));
+};
+track.addEventListener('scroll', updateDots, { passive: true }); updateDots();
+let auto = setInterval(() => document.querySelector('.arrow.next').click(), 5000);
+track.parentElement.addEventListener('mouseenter', () => clearInterval(auto));
+track.parentElement.addEventListener('mouseleave', () => auto = setInterval(() => document.querySelector('.arrow.next').click(), 5000));
+
+/* Animações de entrada + contadores */
+const io = new IntersectionObserver(entries => entries.forEach(en => {
+  if (!en.isIntersecting) return;
+  en.target.classList.add('in');
+  en.target.querySelectorAll('[data-count]').forEach(el => {
+    const end = +el.dataset.count, t0 = performance.now();
+    const tick = t => { const p = Math.min((t - t0) / 1400, 1); el.textContent = Math.round(end * (1 - Math.pow(1 - p, 3))).toLocaleString('pt-BR'); if (p < 1) requestAnimationFrame(tick); };
+    requestAnimationFrame(tick);
+  });
+  io.unobserve(en.target);
+}), { threshold: .15 });
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
